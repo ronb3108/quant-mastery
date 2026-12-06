@@ -1,0 +1,20 @@
+QUANT MASTERY — 3 126 QCM
+
+1. VERSION AUTONOME
+Le fichier Quant_Mastery_Mobile.html fonctionne dans un navigateur sans serveur ni connexion. Les navigateurs mobiles n'ouvrent pas tous correctement les fichiers HTML locaux, et la sauvegarde locale peut y être bloquée. Dans ce cas, utiliser la version PWA.
+
+2. VERSION INSTALLABLE (PWA)
+Décompresser l'archive et publier les fichiers de ce dossier sur un hébergement de sites statiques HTTPS (par exemple GitHub Pages ou un hébergement personnel). L'index.html doit être à la racine du dossier publié. Conserver tous les fichiers ensemble. Aucun serveur applicatif, compte utilisateur ou base de données distante n'est nécessaire.
+
+Android : ouvrir l'adresse HTTPS dans Chrome, utiliser Installer (si proposé) ou le menu du navigateur > Ajouter à l'écran d'accueil / Installer l'application.
+iPhone : ouvrir l'adresse HTTPS dans Safari, menu Partager > Sur l'écran d'accueil (activer Ouvrir comme app web si proposé).
+
+Après un premier chargement en ligne et la mise en cache des ressources, l'application peut fonctionner sans Internet. L'installation et la disponibilité hors ligne dépendent du navigateur. Les fichiers ne sont pas publiés automatiquement.
+
+3. DONNÉES
+Les questions sont intégrées dans index.html. La progression, la session active et les 150 dernières corrections sont sauvegardées dans le stockage local du navigateur si autorisé. Exporter régulièrement la progression et importer la sauvegarde sur un autre appareil. Il n'y a pas de synchronisation automatique. Un effacement des données du site peut supprimer les résultats.
+
+4. UTILISATION
+Séries de 5, 10, 20, 50 ou 100 questions. Choix du chapitre, thème, spécialité, difficulté et chronomètre. +1 correct, -0,25 incorrect, 0 sans réponse. Mélange Fisher-Yates des questions et des cinq propositions à chaque série. L'ordre est conservé pendant la session. Mode entretien ou apprentissage. Banque source inchangée, pas de validation scientifique indépendante exhaustive.
+
+Le rendu des formules LaTeX explicitement délimitées utilise MathJax (licence Apache 2.0 fournie). Les expressions non délimitées restent en texte. Interface française, questions et explications anglaises.
